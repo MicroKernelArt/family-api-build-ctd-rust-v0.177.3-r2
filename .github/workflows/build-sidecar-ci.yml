@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
-      RELEASE_ID: ctd-rust-v0.177.3-r1
+      RELEASE_ID: ctd-rust-v0.177.3-r2
       BUILD_PROFILE: release
       PLATFORM: linux/amd64
       CTD_RELEASE_RECEIPT_PATH: /tmp/ctd-release-receipt.txt
